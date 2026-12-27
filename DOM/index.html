@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/css.css" />
+    <title>DOM</title>
+  </head>
+  <body>
+    <div id="card">
+      <h2 id="name">Чудище</h2>
+      <div>
+        <button id="characteristics">Характеристики</button>
+      </div>
+      <div>
+        <button id="inventory">Инвентарь</button>
+      </div>
+      <div id="characteristics1">
+        <p>Сила: 15</p>
+        <p>Ловкость: 10</p>
+        <p>Интеллект: 5</p>
+        <p>Опыт: <span id="experience">0</span></p>
+      </div>
+      <div class="hidden" id="inventory1">
+        <p>Меч</p>
+        <p>Щит</p>
+        <p>Зелье</p>
+      </div>
+      <div>
+        <button id="task">Выполнить задание</button>
+      </div>
+      <div>
+        <button id="quest">Оповещение квеста</button>
+      </div>
+      <div>
+        <select id="select">
+          <option value="warrior">Воин</option>
+          <option value="mage">Маг</option>
+          <option value="rogue">Разбойник</option>
+        </select>
+      </div>
+      <div id="quest1" class="hidden">
+        <div id="quest2">
+          <p>Новый квест: победи дракона!</p>
+          <button id="close">ОК</button>
+        </div>
+      </div>
+    </div>
+  <script src="js.js"></script>
+  </body>
+</html>

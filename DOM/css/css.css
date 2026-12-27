@@ -1,0 +1,170 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#card {
+    position: center;
+    width: 400px;
+    margin: 0 auto;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: rgb(189, 119, 119);
+}
+
+#name {
+    text-align: left;
+    font-size: 30px;
+    color: white;
+    padding-bottom: 20px;
+}
+
+#characteristics {
+    background-color: white;
+    color: black;
+    text-align: center;
+    border-radius: 5px;
+    width: 100%;
+    font-size: 15px;
+    border: none;
+    padding: 5px;
+    margin-bottom: 10px;
+    border: 2px solid transparent;
+}
+
+#characteristics:hover {
+    background-color: gray;
+    border-color: white;
+}
+
+#inventory {
+    background-color: white;
+    color: black;
+    text-align: center;
+    border-radius: 5px;
+    width: 100%;
+    font-size: 15px;
+    border: none;
+    padding: 5px;
+    margin-bottom: 10px;
+    border: 2px solid transparent;
+}
+
+#characteristics1 {
+    text-align: left;
+    color: white;
+    font-size: 10px;
+    margin: 0 auto;
+}
+
+#characteristics1 p {
+    margin: 5px;
+}
+
+#inventory1 {
+    text-align: left;
+    color: white;
+    font-size: 10px;
+    margin: 0 auto;
+}
+
+#inventory1 p {
+    margin: 5px;
+}
+
+#inventory:hover {
+    background-color: gray;
+    border-color: white;
+}
+
+#task {
+    background-color: white;
+    color: black;
+    text-align: center;
+    border-radius: 5px;
+    width: 100%;
+    font-size: 15px;
+    border: none;
+    padding: 5px;
+    margin-bottom: 10px;
+    border: 2px solid transparent;
+    margin-top: 5px;
+}
+
+#task:hover {
+    background-color: gray;
+    border-color: white;
+}
+
+#quest {
+    background-color: white;
+    color: black;
+    text-align: center;
+    border-radius: 5px;
+    width: 100%;
+    font-size: 15px;
+    border: none;
+    padding: 5px;
+    margin-bottom: 10px;
+    border: 2px solid transparent;
+}
+
+#quest:hover {
+    background-color: gray;
+    border-color: white;
+}
+
+#select {
+    width: 100%;
+}
+
+#quest1 {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+#quest2 {
+  background: white;
+  padding: 20px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+#quest2 p {
+    margin: 15px;
+}
+
+#close {
+    background: none;
+    border: none;
+    padding: 10px;
+}
+
+#close:hover {
+    color: white;
+    background: gray;
+    border-radius: 5px;
+}
+
+.hidden {
+    display: none;
+}
+
+#quest1.hidden {
+    display: none;
+}
